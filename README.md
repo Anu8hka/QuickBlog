@@ -1,31 +1,29 @@
-QuickBlog is a full-stack AI-powered blogging platform that allows users to read, write, and manage blogs efficiently, with secure authentication and admin moderation.
+#QuickBlog
 
-🚀 Features
+Tech Stack:
 
-User Features-
+🖥️ Frontend: React.js
 
-📖 Read blogs without login
+🌐 Backend: Node.js + Express.js
 
-💬 Comment on blogs
+🗄️ Database: MongoDB (Mongoose ODM)
 
-✍️ Create blogs using AI-powered content assistance
+🔐 Authentication: JWT (JSON Web Tokens)
 
-🔐 Secure authentication for users
+🤖 AI Integration: Google Gemini API
 
-🤖 AI Integration
+☁️ Image Handling: ImageKit API
 
-🧠 Integrated Google Gemini API for:
-Blog content generation
+Key Features:
 
+📖 Read blogs and view content publicly
 
+✍️ Create blogs with AI-assisted content generation
 
-Admin Features-
+💬 Commenting system for user engagement
 
-🔑 Admin login with JWT authentication
+🛡️ Admin panel with JWT-based authorization
 
-📝 Approve or reject user-submitted blogs
+📜 Blog approval and content moderation
 
-🗑️ Manage and moderate blog content
-
-🔒 Role-based authorization
-
+📱 Responsive UI with proper error handling
